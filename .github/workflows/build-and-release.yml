@@ -69,7 +69,7 @@ jobs:
       - *install-arm-toolchain
       - *cache
       - name: Run release-plz
-        uses: release-plz/action@487eb7b5c085a664d5c5ca05f4159bd9b591182a # v0.5.120
+        uses: release-plz/action@9e6a522cd311cdbedafbbb111a9aa82d2f97f90b # v0.5.149
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
